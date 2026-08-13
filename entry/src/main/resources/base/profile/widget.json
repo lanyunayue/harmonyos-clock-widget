@@ -1,0 +1,26 @@
+{
+  "forms": [
+    {
+      "name": "ClockWidget",
+      "displayName": "时钟小组件",
+      "description": "精美的桌面时钟卡片，支持模拟时钟和数字时钟显示",
+      "src": "./ets/widget/ClockWidget.ets",
+      "uiSyntax": "arkTS",
+      "window": {
+        "autoDesignWidth": true,
+        "designWidth": 720
+      },
+      "colorMode": "auto",
+      "isDefault": true,
+      "updateEnabled": true,
+      "scheduledUpdateTime": "00:00",
+      "updateDuration": 1,
+      "defaultDimension": "2*2",
+      "supportDimensions": [
+        "2*2",
+        "2*4",
+        "4*4"
+      ]
+    }
+  ]
+}
