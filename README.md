@@ -178,9 +178,9 @@ harmonyos-clock-widget/
 
 ## 作者信息
 
-- **作者**：巫伟鑫
+- **作者**：lanyunayue
 - **日期**：2025-02-15
-- **邮箱**：wuweixin@example.com
+- **邮箱**：wwxwuweixin@qq.com
 
 ## 许可证
 
